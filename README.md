@@ -1,17 +1,17 @@
 # Hey there, I'm Prajwal! 👋
 
-### 📊 Business Analytics Enthusiast | 📈 Data-Driven Problem Solver
+### 📊 Business Analytics Enthusiast | 🚀 Aspiring Product Manager | 💡 Data-Driven Problem Solver
 
-I'm passionate about **Business Analytics, Data Analysis, Machine Learning, and using technology to solve real-world problems**. I enjoy exploring data, identifying patterns, and transforming information into meaningful insights that support better business decisions.
+I'm passionate about **Business Analytics, Product Management, and Technology**. I enjoy understanding business problems, exploring data, identifying opportunities, and thinking about how technology can be used to build meaningful products and solutions.
 
-With a background in Computer Science, I'm continuously developing my skills in data analytics, business intelligence, machine learning, and data visualization while exploring the intersection of technology and business.
+With a background in Computer Science, I'm interested in bridging the gap between business and technology through data-driven decision-making, analytical thinking, and product-oriented problem-solving.
 
 - 📊 Interested in Business Analytics and Data-Driven Decision Making
-- 🐍 Exploring Python, SQL, and Data Analysis
-- 📈 Learning to transform raw data into actionable business insights
-- 🤖 Experienced in exploring AI-based applications and computer vision projects
-- 🌱 Continuously learning and building practical projects
-- 🎯 Goal: To bridge the gap between technology, data, and business strategy
+- 🚀 Passionate about Product Management and Product Strategy
+- 💡 Exploring how data and customer insights can drive better product decisions
+- 🐍 Working with Python, SQL, and data analysis tools
+- 📈 Developing skills in Power BI and business intelligence
+- 🌱 Continuously learning, experimenting, and building practical solutions
 
 ---
 
@@ -57,6 +57,7 @@ With a background in Computer Science, I'm continuously developing my skills in 
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
   <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge" alt="MediaPipe"/>
   <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/DeepFace-6A5ACD?style=for-the-badge" alt="DeepFace"/>
 </p>
 
 ---
@@ -67,19 +68,24 @@ With a background in Computer Science, I'm continuously developing my skills in 
 - Data cleaning and exploratory data analysis
 - Power BI dashboards and business intelligence
 - Excel for business reporting and analysis
-- Applying data insights to real-world business scenarios
+- Product Management fundamentals
+- Product strategy and product lifecycle management
+- Understanding customer needs and product-market fit
 
 ---
 
 ## 🎯 Areas of Interest
 
 - Business Analytics
-- Data Analytics
+- Product Management
+- Product Strategy
 - Business Intelligence
-- Data Visualization
+- Data-Driven Decision Making
+- Product Analytics
+- Customer Insights
 - Artificial Intelligence
-- Business Strategy
-- Technology-Driven Problem Solving
+- Technology-Driven Innovation
+- Business Problem Solving
 
 ---
 
@@ -89,6 +95,6 @@ With a background in Computer Science, I'm continuously developing my skills in 
 
 ---
 
-### 💡 *Turning Data into Insights, and Insights into Better Decisions.*
+### 💡 *Understanding Problems. Discovering Insights. Building Better Products.*
 
 Thanks for visiting my profile! ⭐
