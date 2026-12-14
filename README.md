@@ -1,6 +1,6 @@
 # Hey there, I'm Prajwal! 👋
 
-### 📊 Business Analytics Enthusiast | 🚀 Aspiring Product Manager | 💡 Data-Driven Problem Solver
+### Business Analytics Enthusiast |  Aspiring Product Manager |  Data-Driven Problem Solver
 
 I'm passionate about **Business Analytics, Product Management, and Technology**. I enjoy understanding business problems, exploring data, identifying opportunities, and thinking about how technology can be used to build meaningful products and solutions.
 
